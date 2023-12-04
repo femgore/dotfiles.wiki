@@ -33,6 +33,7 @@ ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 ```
 git clone https://github.com/femgore/dotfiles.git
 cp -R dotfiles/.config/* ~/.config/
+cp -r ~/dotfiles/.wallpaper ~/
 ```
 
 ## Setup gtk theme, icon theme and font
