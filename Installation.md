@@ -31,7 +31,7 @@ ttf-jetbrains-mono ttf-nerd-fonts-symbols papirus-icon-theme
 
 ## Clone repo and configs
 ```
-git clone https://github.com/femgore/dot..git
+git clone https://github.com/femgore/dotfiles.git
 cp -R dotfiles/.config/* ~/.config/
 ```
 
